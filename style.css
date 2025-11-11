@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+background-color: #2e2e32;
+    
+}
+.heading-container{
+    background: #3d3b3b;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 5rem;
+   width: 100%;
+   padding: 1rem;
+}
+.heading-container h2{
+        font-size: 4rem;}
+.game-image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5rem;
+    width: 100%;
+}
+.game-image img{
+  height: 150px;
+    /* border: 2px solid black; */
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 15px;
+    padding:2rem;
+    cursor: pointer;
+}
+.game-image img:hover{
+    opacity: 0.5;
+    border-color: #131313;
+}
+.game-Scores{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 4rem;
+    gap: 5rem;
+}
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #ffff;
+}
+.mgs{
+    display: flex;
+    text-align: center;
+    font-size: 2.5rem;
+    justify-content: center;
+}
+.msg-text{
+background-color: red;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 3rem;
+
+}
+
+
+/* responsive */
+
+@media (max-width: 800px){
+    .game-image{
+        flex-direction: column;
+    }
+    .game-image img{
+        height: 5rem;
+    }
+    .game-Scores{
+        gap: 3rem;
+        font-size: 30px;
+        margin-top: 3rem;
+    }
+    .mgs{
+        font-size: 1.5rem;
+    }
+    .heading-container h2{
+        font-size: 3rem;
+        padding: 50px;
+       
+    }
+}
+@media (max-width: 1000px){
+     .heading-container h2{
+        font-size: 2rem;
+       
+    }
+}
+
+@media (max-width: 700px) and (max-width:400px){
+     .heading-container h2{
+        font-size: 1.5rem;
+        height: 4rem;
+    }
+}
